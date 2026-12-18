@@ -46,4 +46,3 @@ This project performs **Exploratory Data Analysis (EDA)** on a retail sales data
 **Repository:** `OIBSIP`
 ```[cite: 1, 3, 18]
 
-Jaise hi ye commit ho jaye, batao—phir hum **Level 1 - Task 2 (Customer Segmentation Analysis)** shuru karenge!
